@@ -11,18 +11,7 @@
 
 ## 安装
 
-### 方式一：直接下载二进制（推荐，无需任何运行时）
-
-```zsh
-# macOS (x64)
-sudo cp pet-lib/dist/t-pet /usr/local/bin/t-pet
-
-# 一次性写入 ~/.zshrc
-t-pet --install
-source ~/.zshrc
-```
-
-### 方式二：从源码编译
+### 从源码编译
 
 需要 [Bun](https://bun.sh) >= 1.0。
 
